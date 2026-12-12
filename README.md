@@ -38,4 +38,4 @@ Post text in Markdown.
 - `assets/css/main.scss` — all styles; colors and fonts are CSS variables at the top
 - `_config.yml` — site title, menu, footer links
 
-Font: [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/) (SIL OFL), self-hosted in `assets/fonts/`.
+Fonts: Fraunces for headings and Source Serif 4 for text (both SIL OFL), self-hosted in `assets/fonts/`.
