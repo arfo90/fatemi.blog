@@ -1,99 +1,41 @@
----
-title: "About"
-permalink: "/about/"
-layout: page
----
+# fatemi.blog
 
-## Installation
+Personal blog of Amir Fatemi, built with [Jekyll](https://jekyllrb.com/).
 
-Just fork this [repository](https://github.com/niklasbuschmann/contrast) and adjust the `_config.yml` to use with [Github Pages](https://pages.github.com/) and your page is done.
+## Run locally
 
-## Features
-
- - supports dark mode on macOS Mojave
- - optional sidebar
- - MathJax support
- - no external ressources
- - included archive page
- - supports pagination
- - feed generation
- - responsive
- - syntax highlighting
- - supports comments via [disqus](https://disqus.com/) or [isso](http://posativ.org/isso/)
-
-## Based on
-
-- [Hyde](https://github.com/poole/hyde)
-- [Minima](https://github.com/jekyll/minima)
-- [Lagrange](https://github.com/LeNPaul/Lagrange)
-- [Font Awesome](http://fontawesome.io/)
-- [KaTeX](https://katex.org/)
-- [Pygments](https://github.com/richleland/pygments-css)
-
-## Installation (jekyll-remote-theme method)
-
-You can use this theme with the `jekyll-remote-theme` plugin. Just create an empty repo, copy over the `index.html` file and add this to your `_config.yml`:
-
-```yaml
-remote_theme: niklasbuschmann/contrast@v2.11
-
-plugins:
-  - jekyll-remote-theme
+```sh
+bundle install
+bundle exec jekyll serve
 ```
 
-Note: to enable icons you also need to copy over the `_data` folder.
+Then open http://localhost:4000.
 
-## Config
+## Writing a post
 
-Your `_config.yml` could for example look like this:
+Add a file to `_posts/` named `YYYY-MM-DD-title.md`:
 
-```yaml
-title: "Blog Title"
-author: "Blog Author"
-description: "My personal blog about ... something"
-permalink: /:title/
-lang: "en"
-excerpt_separator: "\n\n\n"
-date_format: "%B %d, %Y"
+```markdown
+---
+title: "My post title"
+layout: post
+tags: [programming, notes]
+description: "Optional one-line summary for the home page and link previews."
+---
 
-# Layout
-
-show_excerpts: true        # show article excerpts on the home page
-show_frame: true           # adds a gray frame to the site
-show_sidebar: false        # show a sidebar instead of the usual header
-
-# Menu
-
-navigation:                # accepts {file, title, url, icon, sidebaricon}
-  - {file: "index.html"}
-  - {file: "README.md"}
-
-external:                  # shows a footer with social links - for available icons see fontawesome.com/icons
-  - {title: Mail, icon: envelope, url: "mailto:niklasbuschmann@users.noreply.github.com"}
-  - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
-  - {title: Subscribe, icon: rss, url: "/feed.xml"}
-
-comments:
-#  disqus_shortname: ""    # see https://disqus.com/
-#  isso_domain: ""         # see https://posativ.org/isso/
-
-plugins:
- - jekyll-feed
-
+Post text in Markdown.
 ```
 
-## MathJax
+- **Tags** are plain words in the `tags` list. Every tag shows on the post and becomes a filter on the Archive page; no extra pages to create.
+- **Summary:** the home page uses `description` if set, otherwise the first paragraph.
+- **Math:** add `mathjax: true` to render LaTeX with KaTeX.
 
-Contrast comes preinstalled with a leightweight alternative to MathJax called [KaTeX](https://katex.org/). To display equations in a post simply set `mathjax: true` in the article's front matter.
+## Structure
 
-## License
+- `index.html` — latest posts
+- `archive.html` — every post by year, with search and tag filter (`assets/js/archive.js`)
+- `about.md` — About page
+- `assets/css/main.scss` — all styles; colors and fonts are CSS variables at the top
+- `_config.yml` — site title, menu, footer links, and colors: `palette` (paper, clean or plum) sets the default, `palette_switcher` turns the header dots on or off
 
-[public domain](http://unlicense.org/)
-
-## Screenshots
-
-![screenshot](https://user-images.githubusercontent.com/4943215/109431850-cd711780-7a08-11eb-8601-2763f2ee6bb4.png)
-
-![screenshot](https://user-images.githubusercontent.com/4943215/109431832-b6cac080-7a08-11eb-9c5e-a058680c23a1.png)
-
-![screenshot](https://user-images.githubusercontent.com/4943215/73125194-5f0b8b80-3fa4-11ea-805c-8387187503ad.png)
+Fonts: Inter for headings and Charis SIL (a Charter relative) for text, both SIL OFL and self-hosted in `assets/fonts/`.
