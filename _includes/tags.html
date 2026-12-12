@@ -1,0 +1,7 @@
+{%- if include.tags and include.tags.size > 0 -%}
+<ul class="tags" aria-label="Tags">
+  {%- for tag in include.tags -%}
+  <li><a class="tag" href="{{ "/archive/" | relative_url }}?tag={{ tag | slugify | url_encode }}">{{ tag }}</a></li>
+  {%- endfor -%}
+</ul>
+{%- endif -%}

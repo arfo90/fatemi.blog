@@ -1,10 +1,33 @@
 ---
 layout: default
-title: "Home"
+title: "Posts"
 ---
+{%- assign limit = site.home_posts | default: 10 -%}
+{%- assign posts = site.posts | slice: 0, limit -%}
 
-{% if site.show_excerpts %}
-  {% include home.html %}
-{% else %}
-  {% include archive.html title="Posts" %}
-{% endif %}
+{%- if site.description and site.description != "" %}
+<p class="intro">{{ site.description }}</p>
+{%- endif %}
+
+{%- if posts.size == 0 %}
+<p class="empty">No posts yet.</p>
+{%- endif %}
+
+<ol class="home-posts">
+  {%- for post in posts %}
+  <li>
+    <article>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      {% include meta.html post=post %}
+      {%- assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 40 -%}
+      {%- if summary != "" %}
+      <p class="summary">{{ summary }}</p>
+      {%- endif %}
+    </article>
+  </li>
+  {%- endfor %}
+</ol>
+
+{%- if site.posts.size > limit %}
+<p class="more"><a href="{{ "/archive/" | relative_url }}">All {{ site.posts.size }} posts in the archive →</a></p>
+{%- endif %}

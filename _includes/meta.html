@@ -1,5 +1,14 @@
-<header>
-  <h1><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h1>
-  {%- assign date_format = site.date_format | default: "%B %d, %Y" -%}
+{%- comment -%}
+  Date, optional reading time, and tags for a post.
+  Usage: {% include meta.html post=post reading_time=true %}
+{%- endcomment -%}
+{%- assign date_format = site.date_format | default: "%B %-d, %Y" -%}
+<p class="meta">
   <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: date_format }}</time>
-</header>
+  {%- if include.reading_time %}
+  {%- assign words = include.post.content | strip_html | number_of_words -%}
+  {%- assign minutes = words | divided_by: 220 | at_least: 1 %}
+  <span class="sep" aria-hidden="true">·</span> <span>{{ minutes }} min read</span>
+  {%- endif %}
+</p>
+{% include tags.html tags=include.post.tags %}

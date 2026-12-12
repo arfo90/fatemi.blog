@@ -1,32 +1,37 @@
 title: "Amir Fatemi"
 author: "Amir Fatemi"
-description: ""  # "Made with <b style=\"color: #f45;\">&lt;3</b>"
+description: "Personal blog of Amir Fatemi."   # used in the footer, search results and link previews
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
-date_format: "%B %d, %Y"
+date_format: "%B %-d, %Y"
 
-# Layout
+# Main menu, shown in the header. Each item is {title, url}.
+navigation:
+  - {title: "Posts", url: "/"}
+  - {title: "Archive", url: "/archive/"}
+  - {title: "About", url: "/about/"}
 
-show_excerpts: true        # show article excerpts on the home page
-show_frame: false  # adds a gray frame to the site
-show_sidebar: false        # show a sidebar instead of the usual header
-minimal: false             # use a dark header
+# Links shown in the footer.
+external:
+  - {title: "Email", url: "mailto:amir@fatemi.tech"}
+  - {title: "GitHub", url: "https://github.com/arfo90"}
+  - {title: "RSS", url: "/feed.xml"}
 
-# Menu
-
-navigation:                # accepts {file, title, url, icon, sidebaricon}
-  - {file: "index.html"}
-  - {file: "README.md"}
-
-external:                  # shows a footer with social links - for available icons see fontawesome.com/icons
-  - {title: Mail, icon: envelope, url: "mailto:amir@fatemi.tech"}
-  - {title: Github, icon: github, url: "https://github.com/arfo90"}
-  - {title: Subscribe, icon: rss, url: "/feed.xml"}
+# How many posts the home page lists before pointing to the archive.
+home_posts: 10
 
 comments:
 #  disqus_shortname: ""    # see https://disqus.com/
-#  isso_domain: ""         # see https://posativ.org/isso/
+#  isso_domain: ""         # see https://isso-comments.de/
 
 plugins:
- - jekyll-feed
+  - jekyll-feed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - UNLICENSE.txt
+  - _posts_backup
+  - vendor
