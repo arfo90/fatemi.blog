@@ -6,6 +6,9 @@ lang: "en"
 excerpt_separator: "\n\n\n"
 date_format: "%B %-d, %Y"
 
+# Color palette: paper, clean, sage, slate or plum (see assets/css/main.scss).
+palette: paper
+
 # Main menu, shown in the header. Each item is {title, url}.
 navigation:
   - {title: "Posts", url: "/"}

@@ -1,68 +1,133 @@
 ---
 ---
-/* fatemi.blog — one stylesheet, plain CSS. Colors and fonts live in the variables below. */
+/* fatemi.blog — one stylesheet, plain CSS. Fonts and palettes are defined first. */
 
 @font-face {
-  font-family: "Fraunces";
+  font-family: "Charis SIL";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Charis SIL";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Charis SIL";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Charis SIL";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-ext-700-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url("../fonts/fraunces-latin-ext-wght-normal.woff2") format("woff2-variations");
+  src: url("../fonts/inter-latin-ext-wght-normal.woff2") format("woff2-variations");
   unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
 }
 @font-face {
-  font-family: "Fraunces";
+  font-family: "Charis SIL";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Charis SIL";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Charis SIL";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Charis SIL";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/charis-sil-latin-700-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url("../fonts/fraunces-latin-wght-normal.woff2") format("woff2-variations");
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2-variations");
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: normal;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-latin-ext-wght-normal.woff2") format("woff2-variations");
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: italic;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-latin-ext-wght-italic.woff2") format("woff2-variations");
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: normal;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2-variations");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: italic;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-latin-wght-italic.woff2") format("woff2-variations");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
+
+/* Palettes. Pick one with `palette:` in _config.yml (paper, clean, sage, slate, plum). */
 
 :root {
-  --bg: #f6f0e4;          /* warm paper */
+  --bg: #f6f0e4;
   --text: #241f1a;
   --muted: #5c5245;
-  --accent: #9a3915;      /* rust */
+  --accent: #9a3915;
   --line: #dcd2c0;
-  --soft: #ece4d4;        /* code blocks, chips */
-  --serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --display: "Fraunces", "Source Serif 4", Georgia, serif;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --soft: #ece4d4;
+  --serif: "Charis SIL", Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
   --measure: 41rem;
+}
+[data-palette="clean"] {
+  --bg: #faf9f6;
+  --text: #242424;
+  --muted: #5f5f5f;
+  --accent: #157a14;
+  --line: #e3e1db;
+  --soft: #f0eee9;
+}
+[data-palette="sage"] {
+  --bg: #eff2ea;
+  --text: #1d231e;
+  --muted: #525c52;
+  --accent: #2b6643;
+  --line: #d3dacd;
+  --soft: #e3e8dc;
+}
+[data-palette="slate"] {
+  --bg: #f1f3f6;
+  --text: #1b1f27;
+  --muted: #525a68;
+  --accent: #3144b0;
+  --line: #d5dae2;
+  --soft: #e4e8ee;
+}
+[data-palette="plum"] {
+  --bg: #f8f1f0;
+  --text: #261c20;
+  --muted: #62525a;
+  --accent: #8a2958;
+  --line: #e3d5d5;
+  --soft: #efe4e3;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -73,6 +138,38 @@
     --accent: #eea47c;
     --line: #38322b;
     --soft: #26221d;
+  }
+  [data-palette="clean"] {
+    --bg: #161616;
+    --text: #e8e8e6;
+    --muted: #a3a3a0;
+    --accent: #6fcf6d;
+    --line: #303030;
+    --soft: #212121;
+  }
+  [data-palette="sage"] {
+    --bg: #161a17;
+    --text: #e3e9e1;
+    --muted: #9aa69b;
+    --accent: #86cfa3;
+    --line: #2c342e;
+    --soft: #1f2521;
+  }
+  [data-palette="slate"] {
+    --bg: #15181d;
+    --text: #e4e7ec;
+    --muted: #9ba3b0;
+    --accent: #9db0ff;
+    --line: #2b313b;
+    --soft: #1e2229;
+  }
+  [data-palette="plum"] {
+    --bg: #1b1618;
+    --text: #eee3e6;
+    --muted: #ad9ca3;
+    --accent: #f09abf;
+    --line: #382d31;
+    --soft: #262023;
   }
 }
 
@@ -93,8 +190,7 @@ body {
   color: var(--text);
   font-family: var(--serif);
   font-size: 1.1875rem;    /* 19px */
-  line-height: 1.7;
-  font-optical-sizing: auto;
+  line-height: 1.65;
   text-rendering: optimizeLegibility;
   min-height: 100vh;
   display: flex;
@@ -132,10 +228,10 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 2.5rem 0 2rem;
 }
 .site-title {
-  font-family: var(--display);
-  font-weight: 650;
-  font-size: 1.5rem;
-  letter-spacing: -0.015em;
+  font-family: var(--sans);
+  font-weight: 750;
+  font-size: 1.3rem;
+  letter-spacing: -0.03em;
   color: var(--text);
   text-decoration: none;
 }
@@ -159,14 +255,14 @@ a:hover { text-decoration-thickness: 2px; }
 /* Headings and meta */
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--display);
-  font-weight: 600;
-  line-height: 1.18;
-  letter-spacing: -0.015em;
+  font-family: var(--sans);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   margin: 2em 0 .5em;
   text-wrap: balance;
 }
-h1 { font-size: 2.6rem; font-weight: 560; letter-spacing: -0.025em; }
+h1 { font-size: 2.5rem; font-weight: 750; letter-spacing: -0.03em; }
 h2 { font-size: 1.65rem; }
 h3 { font-size: 1.3rem; }
 h4, h5, h6 { font-size: 1.05rem; letter-spacing: 0; }
@@ -201,7 +297,7 @@ h4, h5, h6 { font-size: 1.05rem; letter-spacing: 0; }
 .home-posts { list-style: none; padding: 0; margin: 0; }
 .home-posts > li { padding: 0 0 2.5rem; margin: 0 0 2.5rem; border-bottom: 1px solid var(--line); }
 .home-posts > li:last-child { border-bottom: 0; margin-bottom: 0; }
-.home-posts h2 { margin: 0 0 .6rem; font-size: 1.85rem; font-weight: 580; letter-spacing: -0.02em; }
+.home-posts h2 { margin: 0 0 .6rem; font-size: 1.7rem; font-weight: 720; letter-spacing: -0.025em; }
 .home-posts h2 a { color: var(--text); text-decoration: none; }
 .home-posts h2 a:hover { color: var(--accent); }
 .summary { margin: .9rem 0 0; }
@@ -237,14 +333,14 @@ h4, h5, h6 { font-size: 1.05rem; letter-spacing: 0; }
 
 .archive-status { color: var(--muted); min-height: 1.5em; margin: 0 0 .5rem; }
 .year { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0 1rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
-.year h2 { font-size: 1.65rem; font-weight: 400; color: var(--accent); margin: .15rem 0 0; letter-spacing: -0.02em; }
+.year h2 { font-size: 1.5rem; font-weight: 300; color: var(--accent); margin: .15rem 0 0; letter-spacing: -0.02em; }
 [hidden] { display: none !important; }
 
 .post-list { list-style: none; padding: 0; margin: 0; }
 .post-list > li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .1rem 1rem; padding: .45rem 0; margin: 0; }
 .post-list > li > div { grid-column: 1; grid-row: 1; }
 .post-list time { grid-column: 2; grid-row: 1; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.post-link { color: var(--text); text-decoration: none; font-family: var(--display); font-weight: 560; font-size: 1.2rem; line-height: 1.3; }
+.post-link { color: var(--text); text-decoration: none; font-family: var(--sans); font-weight: 650; font-size: 1.1rem; line-height: 1.35; letter-spacing: -0.01em; }
 .post-link:hover { color: var(--accent); }
 .post-list .tags { margin-top: .15rem; }
 
@@ -274,7 +370,7 @@ th { font-family: var(--sans); font-size: .78rem; letter-spacing: .09em; text-tr
 /* Previous / next */
 
 .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3.5rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
-.post-nav a { text-decoration: none; color: var(--text); font-family: var(--display); font-weight: 560; line-height: 1.3; }
+.post-nav a { text-decoration: none; color: var(--text); font-family: var(--sans); font-weight: 650; line-height: 1.3; letter-spacing: -0.01em; }
 .post-nav a:hover { color: var(--accent); }
 .post-nav span { display: block; color: var(--muted); font-weight: 400; margin-bottom: .3rem; }
 .post-nav .next { text-align: right; grid-column: 2; }

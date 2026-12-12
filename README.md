@@ -36,6 +36,6 @@ Post text in Markdown.
 - `archive.html` — every post by year, with search and tag filter (`assets/js/archive.js`)
 - `about.md` — About page
 - `assets/css/main.scss` — all styles; colors and fonts are CSS variables at the top
-- `_config.yml` — site title, menu, footer links
+- `_config.yml` — site title, menu, footer links, and `palette` (paper, clean, sage, slate, plum)
 
-Fonts: Fraunces for headings and Source Serif 4 for text (both SIL OFL), self-hosted in `assets/fonts/`.
+Fonts: Inter for headings and Charis SIL (a Charter relative) for text, both SIL OFL and self-hosted in `assets/fonts/`.
