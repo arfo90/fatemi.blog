@@ -6,8 +6,10 @@ lang: "en"
 excerpt_separator: "\n\n\n"
 date_format: "%B %-d, %Y"
 
-# Color palette: paper, clean, sage, slate or plum (see assets/css/main.scss).
+# Colors. `palette` is the default: paper (warm, rust), clean (off-white, green) or plum (blush, plum).
+# `palette_switcher` shows three small dots in the header so readers can switch; their choice is remembered.
 palette: paper
+palette_switcher: true
 
 # Main menu, shown in the header. Each item is {title, url}.
 navigation:
