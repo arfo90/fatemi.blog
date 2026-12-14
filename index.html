@@ -5,10 +5,6 @@ title: "Posts"
 {%- assign limit = site.home_posts | default: 10 -%}
 {%- assign posts = site.posts | slice: 0, limit -%}
 
-{%- if site.description and site.description != "" %}
-<p class="intro">{{ site.description }}</p>
-{%- endif %}
-
 {%- if posts.size == 0 %}
 <p class="empty">No posts yet.</p>
 {%- endif %}

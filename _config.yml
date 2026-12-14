@@ -1,6 +1,6 @@
 title: "Amir Fatemi"
 author: "Amir Fatemi"
-description: "Personal blog of Amir Fatemi."   # used in the footer, search results and link previews
+description: "Amir Fatemi writes about software engineering, infrastructure and SRE."   # used in search results and link previews (not shown on the page)
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
