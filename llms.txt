@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+{{ site.author.name }} is a software engineer and engineering leader (EM, Head of Engineering, Director of Engineering) who started as a .NET developer and later worked in Ruby and Go. This blog covers engineering practice, architecture, operations, SRE and leadership.
+
+Every post is also available as plain Markdown: add `index.md` to the post URL (for example {{ site.posts.first.url | append: "index.md" | absolute_url }}). All posts in one file: {{ "/llms-full.txt" | absolute_url }}
+
+## Posts
+{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | append: "index.md" | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 200 }} ({{ post.date | date: "%Y-%m-%d" }})
+{%- endfor %}
+
+## About
+
+- [About {{ site.author.name }}]({{ "/about/" | absolute_url }})
+- [Archive of all posts]({{ "/archive/" | absolute_url }})
+- [Atom feed]({{ "/feed.xml" | absolute_url }})
+- [Sitemap]({{ "/sitemap.xml" | absolute_url }})
+{%- for link in site.social.links %}
+- [{{ link | remove: "https://" }}]({{ link }})
+{%- endfor %}

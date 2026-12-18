@@ -2,6 +2,7 @@
 title: "About"
 permalink: /about/
 layout: page
+description: "About Amir Fatemi: software engineer, SRE by accident and engineering leader (EM, Head of Engineering, Director of Engineering)."
 ---
 
 Hi, I'm Amir: a software engineer at heart and an SRE by accident.

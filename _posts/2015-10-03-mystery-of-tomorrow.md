@@ -2,6 +2,8 @@
 title: "Mystery of Tomorrow"
 date: 2015-10-03 18:43:07 +0000
 layout: post
+description: "A six-week generic login framework that was never used: why building for an uncertain tomorrow leads to overengineering, and how agile and MMF help you avoid it."
+image: /assets/images/posts/mystery-of-tomorrow.gif
 tags: [agile, scrum, software development]
 ---
 
