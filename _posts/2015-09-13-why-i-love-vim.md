@@ -2,6 +2,8 @@
 title: "Why I love Vim"
 date: 2015-09-13 16:48:03 +0000
 layout: post
+description: "How a former .NET developer and Visual Studio addict ended up making Vim the number one tool in his toolkit: light, portable, customizable and command-line friendly."
+image: /assets/images/posts/why-i-love-vim.png
 tags: [vim, linux, programming]
 ---
 

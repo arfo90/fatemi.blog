@@ -2,6 +2,8 @@
 title: "Monitoring, beyond pinging the healthcheck"
 date: 2018-09-06 20:40:00 +0000
 layout: post
+description: "A health check ping is not enough. What to monitor on your hosts and applications so you can find the cause of an outage in minutes, not hours."
+image: /assets/images/posts/monitoring-datadog-dashboard.png
 tags: [monitoring, devops, sre, infrastructure]
 ---
 

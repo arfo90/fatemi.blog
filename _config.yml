@@ -1,5 +1,8 @@
 title: "Amir Fatemi"
-author: "Amir Fatemi"
+url: "https://fatemi.blog"     # full address of the live site; used for canonical links, the sitemap, feeds and link previews
+author:
+  name: "Amir Fatemi"
+  url: "https://fatemi.blog/about/"
 description: "Amir Fatemi writes about software engineering, infrastructure and SRE."   # used in search results and link previews (not shown on the page)
 permalink: /:title/
 lang: "en"
@@ -30,8 +33,28 @@ comments:
 #  disqus_shortname: ""    # see https://disqus.com/
 #  isso_domain: ""         # see https://isso-comments.de/
 
+# Search engines, link previews and AI agents.
+# `social.links` tells search engines which profiles belong to you (shown as "sameAs" in structured data).
+social:
+  name: "Amir Fatemi"
+  links:
+    - "https://github.com/arfo90"
+    - "https://medium.com/@arfo90"
+
+# Link-preview image for every page; a post's own `image:` front matter overrides it.
+defaults:
+  - scope: {path: ""}
+    values:
+      image: /assets/images/og-default.png
+
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Cloudflare Pages reads _headers from the built site; Jekyll skips underscore files unless listed here.
+include:
+  - _headers
 
 exclude:
   - README.md

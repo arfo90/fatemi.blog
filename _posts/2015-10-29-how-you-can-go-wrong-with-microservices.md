@@ -2,6 +2,8 @@
 title: "How you can go wrong with Microservices"
 date: 2015-10-29 17:19:31 +0000
 layout: post
+description: "Lessons from building microservices: too much technology flexibility, ignoring Conway's law and service borders, and a poor CI and deployment plan can make them a nightmare."
+image: /assets/images/posts/microservices-cover.jpeg
 tags: [microservices, architecture, software development]
 ---
 
