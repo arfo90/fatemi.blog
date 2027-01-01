@@ -70,7 +70,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© {{ site.time | date: "%Y" }} {{ site.author.name | default: site.author | escape }}</p>
+    <p>© <span id="footer-year">{{ site.time | date: "%Y" }}</span> {{ site.author.name | default: site.author | escape }}</p>
     {%- if site.external %}
     <nav aria-label="Elsewhere">
       {%- for item in site.external -%}
@@ -79,6 +79,10 @@
     </nav>
     {%- endif %}
   </footer>
+  <script>
+    // The year above is set when the site is built; keep it current between builds.
+    document.getElementById("footer-year").textContent = new Date().getFullYear();
+  </script>
   {%- if site.palette_switcher %}
   <script src="{{ "/assets/js/palette.js" | relative_url }}" defer></script>
   {%- endif %}
